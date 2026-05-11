@@ -1,0 +1,12 @@
+[
+  { "id": "guangwei", "name": "光威", "country": "中国", "description": "国产老牌鱼竿制造商，性价比之王" },
+  { "id": "huashi", "name": "化氏", "country": "中国", "description": "化绍新创立，专注竞技和野钓" },
+  { "id": "tianyuan", "name": "天元", "country": "中国", "description": "邓刚代言，主打性价比野钓竿" },
+  { "id": "daiwa", "name": "达瓦", "country": "日本", "description": "全球顶级渔具品牌，技术领先" },
+  { "id": "shimano", "name": "禧玛诺", "country": "日本", "description": "日本百年渔具品牌，品质卓越" },
+  { "id": "handing", "name": "汉鼎", "country": "中国", "description": "国产性价比品牌，电商销量领先" },
+  { "id": "diaoyuwang", "name": "钓鱼王", "country": "中国", "description": "国产知名品牌，产品线丰富" },
+  { "id": "yongsheng", "name": "永胜", "country": "中国", "description": "高端国产品牌，竞技级品质" },
+  { "id": "kuying", "name": "酷影", "country": "中国", "description": "新锐品牌，主打轻量化设计" },
+  { "id": "benmu", "name": "本牧", "country": "中国", "description": "中高端国产品牌，做工精细" }
+]
